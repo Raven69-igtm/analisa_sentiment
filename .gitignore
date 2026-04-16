@@ -1,0 +1,32 @@
+# Root .gitignore for ProjectSentiment
+
+# General
+.DS_Store
+.idea/
+.vscode/
+
+# Web App (Laravel)
+/web-app/.env
+/web-app/vendor/
+/web-app/node_modules/
+/web-app/public/storage
+/web-app/public/hot
+/web-app/storage/*.key
+/web-app/storage/framework/cache/data/*
+/web-app/storage/framework/views/*.php
+/web-app/storage/framework/sessions/*
+/web-app/storage/logs/*.log
+/web-app/bootstrap/cache/*.php
+/web-app/.phpunit.result.cache
+/web-app/auth.json
+
+# Python ML
+/python-ml/venv/
+/python-ml/__pycache__/
+/python-ml/*.pyc
+/python-ml/.env
+
+# Go Scraper
+/go-scraper/.env
+/go-scraper/go-scraper
+/go-scraper/bin/
